@@ -80,7 +80,7 @@ const menu = async (m, sock) => {
 
   // Main menu with category buttons
   if (cmd === 'menu') {
-    await m.React('🪆');
+    await m.React('🥹');
     await sock.sendMessage(m.from, {
       image: { url: profilePic },
       caption: `*╭━[ ᴘᴏᴘᴋɪᴅ-ᴘᴏᴡᴇʀᴇᴅ ʙᴏᴛ ]━╮*
