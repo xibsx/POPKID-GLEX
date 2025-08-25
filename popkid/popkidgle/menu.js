@@ -83,25 +83,103 @@ const menu = async (m, sock) => {
     await m.React('🥹');
     await sock.sendMessage(m.from, {
       image: { url: profilePic },
-      caption: `*╭━[ ᴘᴏᴘᴋɪᴅ-ᴘᴏᴡᴇʀᴇᴅ ʙᴏᴛ ]━╮*
-*┋*▧ *ᴏᴡɴᴇʀ*    : ${ownerName}
-*┋*▧ *ᴠᴇʀsɪᴏɴ*  : 2.0.0
-*┋*▧ *ᴍᴏᴅᴇ*     : ${mode}
-*┋*▧ *ᴜᴘᴛɪᴍᴇ*   : ${uptime}
-*┋*▧ *ᴘʀᴇғɪx*   : "${prefix}"
-╰──────────────╶╶╶·····◈
+      caption: `
+      
+*╭━[ ──◈ UBS ◈──]━╮*
+⤪ ⤬⤬⤬⤬⤬⤬⤬⤬⤬⤬⤬⤬⤬⤮ 
+⤬      _*POPKID—GEL*_   ⤬
+⤪ ⤬⤬⤬⤬⤬⤬⤬⤬⤬⤬⤬⤬⤬⤮
+█░█ █▀▀ █░ █░ █▀█ █  
+█▀█ ██▄ █▄ █▄ █▄█ ▄  
+╭━━〔 *QUICK-I* 〕━━┈⊷    
+│ ATTENTION PLZ
+│   *ᴍᴏᴅᴇ*     : ${mode}
+│   *ᴜᴘᴛɪᴍᴇ*   : ${uptime}
+│   *ᴘʀᴇғɪx*   : "${prefix}"
+│  *BOT INFO*
+│  THIS IS OFFICIALEDITION 
+│  OWN BY 
+│  *UNITED BOTS STATE*
+│       _*UBS*_
+│   IF YOUR BOT DEV 
+│  MEET 
+│  *+255754206718*
+╰──┬─━〔 *U*〕━┈⊷  
+        ├─━〔  *B*〕━┈⊷
+        ╰─━〔 *S*〕━┈⊷
 
-Select a category below to view commands:`,
-      buttons: [
-        { buttonId: `${prefix}mainmenu`, buttonText: { displayText: '🌟 MAIN MENU' }, type: 1 },
-        { buttonId: `${prefix}ownermenu`, buttonText: { displayText: '👑 OWNER ZONE' }, type: 1 },
-        { buttonId: `${prefix}aimenu`, buttonText: { displayText: '🤖 AI ZONE' }, type: 1 },
-        { buttonId: `${prefix}convertmenu`, buttonText: { displayText: '🎨 CONVERTERS' }, type: 1 },
-        { buttonId: `${prefix}searchmenu`, buttonText: { displayText: '🔍 SEARCH TOOLS' }, type: 1 },
-        { buttonId: `${prefix}groupmenu`, buttonText: { displayText: '👥 GROUP ZONE' }, type: 1 },
-        { buttonId: `${prefix}audiomenu`, buttonText: { displayText: '🎧 AUDIO FX' }, type: 1 },
-        { buttonId: `${prefix}reactmenu`, buttonText: { displayText: '😊 REACTIONS' }, type: 1 }
-      ],
+Select a command to execute:`,
+  footer: "Popkid Bot • Tap any button to use the command",
+  buttons: [
+    // 🤖 AI ZONE
+buttonId: `${prefix}aimenu`, buttonText: { displayText: ' *🤖 AI ZONE* ' }, type: 1 },
+
+    { buttonId: `${prefix}gpt`, buttonText: { displayText: '💬 GPT' }, type: 1 },
+    { buttonId: `${prefix}lydia`, buttonText: { displayText: '🧠 LYDIA' }, type: 1 },
+    { buttonId: `${prefix}gemini`, buttonText: { displayText: '🔷 GEMINI' }, type: 1 },
+    { buttonId: `${prefix}chatbot`, buttonText: { displayText: '🤳 CHATBOT' }, type: 1 },
+{ buttonId: `${prefix}chatboton`, buttonText: { displayText: '🤳 START CHATBOT' }, type: 1 },
+  { buttonId: `${prefix}chatbotoff`, buttonText: { displayText: '🤳 STOP CHATBOT' }, type: 1 },
+
+    // 👑 OWNER
+  { buttonId: `${prefix}ownermenu`, buttonText: { displayText: '👑 OWNER ZONE' }, type: 1 },
+
+    { buttonId: `${prefix}join`, buttonText: { displayText: '📥 JOIN' }, type: 1 },
+    { buttonId: `${prefix}autoread`, buttonText: { displayText: '👀 AUTOREAD' }, type: 1 },
+    { buttonId: `${prefix}restart`, buttonText: { displayText: '🔄 RESTART' }, type: 1 },
+    { buttonId: `${prefix}block`, buttonText: { displayText: '🚫 BLOCK' }, type: 1 },
+    { buttonId: `${prefix}unblock`, buttonText: { displayText: '✅ UNBLOCK' }, type: 1 },
+
+    // 🎨 CONVERTERS
+        { buttonId: `${prefix}convertmenu`, buttonText: { displayText: '🎨 CONVERTERS' }, type: 1 }, 
+
+    { buttonId: `${prefix}sticker`, buttonText: { displayText: '🎨 STICKER' }, type: 1 },
+    { buttonId: `${prefix}attp`, buttonText: { displayText: '🌈 ATTP' }, type: 1 },
+    { buttonId: `${prefix}mp3`, buttonText: { displayText: '🎵 MP3' }, type: 1 },
+    { buttonId: `${prefix}take`, buttonText: { displayText: '📷 TAKE' }, type: 1 },
+    { buttonId: `${prefix}ss`, buttonText: { displayText: '📸 SCREENSHOT' }, type: 1 },
+
+    // 🔍 SEARCH
+    { buttonId: `${prefix}searchmenu`, buttonText: { displayText: '🔍 SEARCH TOOLS' }, type: 1 },
+
+    { buttonId: `${prefix}play`, buttonText: { displayText: '🎵 PLAY' }, type: 1 },
+    { buttonId: `${prefix}video`, buttonText: { displayText: '🎥 VIDEO' }, type: 1 },
+    { buttonId: `${prefix}ytsearch`, buttonText: { displayText: '🔍 YT SEARCH' }, type: 1 },
+    { buttonId: `${prefix}instagram`, buttonText: { displayText: '📷 INSTAGRAM' }, type: 1 },
+    { buttonId: `${prefix}tiktok`, buttonText: { displayText: '📱 TIKTOK' }, type: 1 },
+
+    // 👥 GROUP
+  { buttonId: `${prefix}groupmenu`, buttonText: { displayText: '👥 GROUP ZONE' }, type: 1 },
+
+    { buttonId: `${prefix}tagall`, buttonText: { displayText: '🏷️ TAGALL' }, type: 1 },
+    { buttonId: `${prefix}kickall`, buttonText: { displayText: '👢 KICKALL' }, type: 1 },
+    { buttonId: `${prefix}add`, buttonText: { displayText: '➕ ADD' }, type: 1 },
+    { buttonId: `${prefix}demote`, buttonText: { displayText: '⬇️ DEMOTE' }, type: 1 },
+    { buttonId: `${prefix}promote`, buttonText: { displayText: '⬆️ PROMOTE' }, type: 1 },
+
+    // 🎧 AUDIO FX
+     { buttonId: `${prefix}audiomenu`, buttonText: { displayText: '🎧 AUDIO FX' }, type: 1 },
+    { buttonId: `${prefix}bass`, buttonText: { displayText: '🔊 BASS' }, type: 1 },
+    { buttonId: `${prefix}nightcore`, buttonText: { displayText: '🎶 NIGHTCORE' }, type: 1 },
+    { buttonId: `${prefix}slow`, buttonText: { displayText: '🐢 SLOW' }, type: 1 },
+    { buttonId: `${prefix}fast`, buttonText: { displayText: '🐇 FAST' }, type: 1 },
+    { buttonId: `${prefix}reverse`, buttonText: { displayText: '↩️ REVERSE' }, type: 1 },
+
+    // 😊 REACTIONS
+       { buttonId: `${prefix}reactmenu`, buttonText: { displayText: '😊 REACTIONS' }, type: 1 },
+    { buttonId: `${prefix}pat`, buttonText: { displayText: '🥰 PAT' }, type: 1 },
+    { buttonId: `${prefix}hug`, buttonText: { displayText: '🤗 HUG' }, type: 1 },
+    { buttonId: `${prefix}kiss`, buttonText: { displayText: '💋 KISS' }, type: 1 },
+    { buttonId: `${prefix}slap`, buttonText: { displayText: '👋 SLAP' }, type: 1 },
+    { buttonId: `${prefix}dance`, buttonText: { displayText: '💃 DANCE' }, type: 1 },
+
+    // ⚙️ UTILITIES
+    { buttonId: `${prefix}menu`, buttonText: { displayText: '📋 MENU' }, type: 1 },
+    { buttonId: `${prefix}speed`, buttonText: { displayText: '⚡ SPEED' }, type: 1 },
+    { buttonId: `${prefix}alive`, buttonText: { displayText: '💚 ALIVE' }, type: 1 },
+    { buttonId: `${prefix}ping`, buttonText: { displayText: '🏓 PING' }, type: 1 },
+    { buttonId: `${prefix}owner`, buttonText: { displayText: '👑 OWNER' }, type: 1 }
+  ],
       headerType: 4
     });
   }
